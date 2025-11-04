@@ -1,16 +1,24 @@
-## Hi there 👋
+Mohammad Umer
+Cyber security Student|HITEC University,Taxila
 
-<!--
-**Omer24024/Omer24024** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+About Me
+I'm a Computer Science student focusing on Cyber Security.
+I enjoy learning about programming,AI and web development.
 
-Here are some ideas to get you started:
+skills
+Programming:java,c++,python
+web Development:HTML,CSS
+Tools: Git,GitHub,VS code
+Concepts:OOP,File Handling,GUI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Education
+HITEC University,Taxila  BS Cyber Security
+(Expected Graduation:2028)
+
+Projects
+To-Do List(java)-Console-based task manager using OOP and file handling.
+HTML & CSS Website-Multi-page site with form ND STYLE FEATURES.
+
+Contact
+Email:24-cys-024@student.hitecuni.edu.pk
+https://github.com/Omer
